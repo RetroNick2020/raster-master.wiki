@@ -1,5 +1,5 @@
 Welcome to the raster-master wiki!
 
-![](https://github.com/nickshardware/raster-master/wiki/RM.PNG)
+[[images\RM.PNG]]
 
 
