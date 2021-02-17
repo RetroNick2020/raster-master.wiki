@@ -1,6 +1,4 @@
 Welcome to the raster-master wiki!
-
-[[images/RM.PNG]]
-![](images/RM.PNG)
+![](https://github.com/nickshardware/raster-master/wiki/Home/images/RM.PNG)
 
 
