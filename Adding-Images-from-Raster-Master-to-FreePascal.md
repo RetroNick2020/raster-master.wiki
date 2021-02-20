@@ -3,7 +3,7 @@ Draw your Image. I have made a little truck for the example!
 Click on the select tool and mark the area you want to include in your program.
 ![](https://github.com/nickshardware/raster-master/wiki/images/truck2.png)
 From the File menu select Export->FreePascal Const
-![](https://github.com/nickshardware/raster-master/wiki/images/truck.png)
+![](https://github.com/nickshardware/raster-master/wiki/images/truck5.png)
 Save the file where your program is located - it will have a *.con extension. I will call mine truck.con
 
 In your Freepascal program include the truck.con. You can do a Control Kr from the fp editor to insert the 
